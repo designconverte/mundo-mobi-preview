@@ -3768,3 +3768,69 @@ html.mm-menu-aberto .flutuante {
       linear-gradient(0deg, rgb(4 7 15 / 0.9) 0%, rgb(4 7 15 / 0) 26%);
   }
 }
+
+.hero__etiqueta-curta {
+  display: none;
+}
+
+.menu__item {
+  padding: 0.875rem 0;
+  font-size: clamp(1.5rem, 1rem + 2.6vw, 2.125rem);
+  font-stretch: 118%;
+}
+
+@media (max-width: 39.99em) {
+  .hero__etiqueta {
+    gap: 0.5rem;
+    padding: 0.4375rem 0.875rem 0.4375rem 0.625rem;
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .hero__etiqueta-longa {
+    display: none;
+  }
+
+  .hero__etiqueta-curta {
+    display: inline;
+  }
+
+  .hero__lead {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hero__titulo {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 63.99em) {
+  .mm-modal__galeria {
+    height: 56vh;
+    max-height: 30rem;
+  }
+
+  .mm-modal .es-catalogo-galeria__foto {
+    padding: 2.75rem 0.5rem 0.75rem;
+  }
+
+  .mm-modal__galeria::before {
+    left: 8%;
+    right: 8%;
+    bottom: 22%;
+  }
+
+  .mm-modal__miniaturas {
+    justify-content: flex-start;
+    gap: 0.375rem;
+    padding: 0.5rem 0.75rem 0.625rem;
+  }
+
+  .mm-modal__mini {
+    width: 3.5rem;
+    border-radius: 12px;
+  }
+}
