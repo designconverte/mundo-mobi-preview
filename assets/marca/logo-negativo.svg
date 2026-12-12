@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="505" viewBox="145 102 1480 505" role="img" aria-labelledby="mobi-title">
+  <title id="mobi-title">Mundo Mobi — Seu mundo em movimento</title>
+  <defs>
+    <path id="mobi-m" d="M226 522 349 295Q352 288 361 288H425Q437 288 441 295L510 406 679 292Q685 288 693 288H780Q784 288 782 293L683 520Q680 528 666 528H597Q592 528 594 524L663 367 482 493 405 366 333 518Q331 526 320 527H227Q222 527 226 522Z"/>
+    <path id="mobi-b" d="M1120 290 1343 289C1395 288 1427 303 1424 342 1422 371 1397 391 1372 398 1398 409 1412 433 1396 467 1378 506 1339 530 1289 530L1053 528Q1049 528 1051 524L1109 380Q1111 372 1121 372H1315C1329 372 1340 366 1343 356 1346 344 1336 339 1323 339L1143 338Q1132 339 1129 332L1117 295Q1115 290 1120 290ZM1169 425 1149 473H1277C1298 473 1316 466 1320 450 1325 434 1313 425 1298 425Z"/>
+    <path id="mobi-i" d="M1483 290H1556Q1561 290 1559 295L1471 520Q1468 529 1457 530H1395Q1390 530 1392 525L1475 296Q1477 290 1483 290Z"/>
+    <path id="mobi-ring" d="M909 290C915 289 914 293 911 300L899 328C849 338 810 372 800 411 789 458 827 489 886 488 949 488 1013 451 1032 402 1047 364 1026 336 989 327L1004 290C1051 301 1084 332 1082 378 1080 452 991 524 892 532 807 539 751 500 752 441 753 377 822 303 909 290Z"/>
+    <path id="mobi-switch" d="M946 281C950 270 964 268 972 272 979 275 981 281 977 290L938 382C934 391 921 394 913 388 907 384 907 378 910 372Z"/>
+    <path id="mobi-orbit-top" d="M974 194C1085 154 1178 135 1270 131 1352 128 1424 136 1459 157 1493 177 1509 207 1501 234 1493 267 1462 302 1422 328L1390 295C1415 272 1425 244 1411 221 1386 182 1310 161 1216 161 1138 161 1062 173 974 194Z"/>
+    <path id="mobi-orbit-bottom" d="M480 479C418 500 355 529 354 555 352 579 395 594 455 592 563 590 730 539 816 520 715 542 608 564 515 563 472 563 431 558 427 539 424 524 451 501 489 484Z"/>
+    <path id="mobi-world" d="M378 247 409 191H430L445 225 494 193Q498 190 502 191H520L489 248Q488 249 485 249H466L487 212 440 244H430L417 213 397 248 379 250Q377 250 378 247Z
+       M548 190H570L551 225C546 234 555 236 569 236 580 236 586 233 590 226L609 191H631L612 227C604 244 586 250 560 249 541 249 531 244 528 237 524 232 528 225 532 217Z
+       M632 247 660 191H678L705 226 724 191H744L716 247Q716 249 711 249H698L669 211 651 247Q651 249 646 249H632Q630 249 632 247Z
+       M744 247 772 188H826C849 188 862 195 858 209 853 229 836 245 814 248 802 250 793 249 782 249H745Q742 249 744 247ZM789 203 773 234H801C820 235 824 230 834 214 839 205 832 203 824 203Z
+       M871 230C878 210 897 191 921 191H948C970 191 981 201 974 217 966 236 949 250 926 251H901C879 251 867 243 871 230ZM893 226C889 234 897 236 908 236H926C940 236 946 232 951 222L955 215C958 207 952 203 944 203H921C908 203 899 211 893 226Z"/>
+    <clipPath id="mobi-m-clip"><use href="#mobi-m"/></clipPath>
+    <clipPath id="mobi-b-clip"><use href="#mobi-b" clip-rule="evenodd"/></clipPath>
+    <clipPath id="mobi-i-clip"><use href="#mobi-i"/></clipPath>
+    <clipPath id="mobi-top-clip"><use href="#mobi-orbit-top"/></clipPath>
+    <clipPath id="mobi-bottom-clip"><use href="#mobi-orbit-bottom"/></clipPath>
+    <clipPath id="mobi-ring-clip"><use href="#mobi-ring"/></clipPath>
+
+    <linearGradient id="mobi-metal" x1="0" y1="287" x2="0" y2="529" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".27" stop-color="#fafafa"/>
+      <stop offset=".32" stop-color="#eff0f2"/>
+      <stop offset=".43" stop-color="#e3e7eb"/>
+      <stop offset=".56" stop-color="#c2cad0"/>
+      <stop offset=".68" stop-color="#9eabb7"/>
+      <stop offset=".80" stop-color="#8b9eaf"/>
+      <stop offset=".87" stop-color="#91afc4"/>
+      <stop offset=".94" stop-color="#b0eaff"/>
+      <stop offset="1" stop-color="#f2ffff"/>
+    </linearGradient>
+    <linearGradient id="mobi-edge" x1=".28" y1="0" x2=".61" y2="1">
+      <stop stop-color="#efeff1" stop-opacity=".64"/>
+      <stop offset=".24" stop-color="#fff" stop-opacity=".44"/>
+      <stop offset=".49" stop-color="#fff" stop-opacity=".97"/>
+      <stop offset=".82" stop-color="#e7faff"/>
+      <stop offset="1" stop-color="#b6fbff"/>
+    </linearGradient>
+    <linearGradient id="mobi-lowlight" x1="0" y1="288" x2="0" y2="528" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#00afff" stop-opacity=".07"/>
+      <stop offset=".62" stop-color="#008add" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#00cfff"/>
+    </linearGradient>
+    <linearGradient id="mobi-orbit" x1=".28" y1=".05" x2=".88" y2="1">
+      <stop stop-color="#00f8ff"/>
+      <stop offset=".51" stop-color="#00f2fa"/>
+      <stop offset=".8" stop-color="#0489ed"/>
+      <stop offset="1" stop-color="#003095"/>
+    </linearGradient>
+    <linearGradient id="mobi-top-glint" x1="1000" y1="165" x2="1500" y2="204" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#adffff" stop-opacity="0"/>
+      <stop offset=".17" stop-color="#eaffff"/>
+      <stop offset=".58" stop-color="#bfffff" stop-opacity=".52"/>
+      <stop offset=".92" stop-color="white"/>
+      <stop offset="1" stop-color="#b9feff"/>
+    </linearGradient>
+    <linearGradient id="mobi-sweep-glint" x1="365" y1="558" x2="471" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ecffff"/>
+      <stop offset=".57" stop-color="#b8ffff" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#93ffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mobi-power" x1=".35" y1="0" x2=".65" y2="1">
+      <stop stop-color="#8cfcff"/>
+      <stop offset=".2" stop-color="#09feff"/>
+      <stop offset=".45" stop-color="#00fcff"/>
+      <stop offset=".85" stop-color="#00f3ff"/>
+      <stop offset="1" stop-color="#09f8ff"/>
+    </linearGradient>
+    <linearGradient id="mobi-rim" x1=".30" y1="0" x2=".59" y2="1">
+      <stop stop-color="#f4ffff"/>
+      <stop offset=".32" stop-color="#9dfbff"/>
+      <stop offset=".61" stop-color="#d4ffff"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <linearGradient id="mobi-button" x1=".35" y1="0" x2=".58" y2="1">
+      <stop stop-color="#bbffff"/>
+      <stop offset=".12" stop-color="#adfeff"/>
+      <stop offset=".41" stop-color="#00fbff"/>
+      <stop offset="1" stop-color="#00f9fd"/>
+    </linearGradient>
+    <linearGradient id="mobi-world-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".83" stop-color="#fafafa"/>
+      <stop offset="1" stop-color="#effdff"/>
+    </linearGradient>
+    <linearGradient id="mobi-slogan-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#f2f2f2"/>
+    </linearGradient>
+
+    <filter id="mobi-glow" x="155" y="118" width="1445" height="460" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="outer"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.8" result="near"/>
+      <feMerge><feMergeNode in="outer"/><feMergeNode in="near"/></feMerge>
+    </filter>
+    <filter id="mobi-near-glow" x="155" y="245" width="1445" height="320" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+    <filter id="mobi-glow-world" x="350" y="165" width="650" height="108" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="mobi-glint" x="940" y="112" width="600" height="220" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="mobi-soft" x="0" y="0" width="1774" height="610" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="mobi-reflection" x="0" y="0" width="1774" height="610" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="5.5"/>
+    </filter>
+  </defs>
+
+  <g fill="none" stroke="#00bfff" stroke-linecap="round" filter="url(#mobi-glow)">
+    <path d="M1380 137C1459 147 1500 170 1501 220" stroke-width="6" opacity=".75"/>
+    <use href="#mobi-ring" stroke-width="10" opacity=".79"/>
+    <use href="#mobi-switch" stroke-width="7" opacity=".82"/>
+    <g stroke="url(#mobi-lowlight)" stroke-width="6">
+      <use href="#mobi-m"/><use href="#mobi-b"/><use href="#mobi-i"/>
+    </g>
+    <path d="M227 526H319M596 527H667M1056 525 1280 529Q1307 529 1328 525M1395 528H1455" stroke-width="8"/>
+  </g>
+  <g fill="none" stroke="#00caff" stroke-linecap="round" filter="url(#mobi-near-glow)">
+    <use href="#mobi-ring" stroke-width="3.8"/>
+    <use href="#mobi-switch" stroke-width="3"/>
+    <path d="M229 525H321M596 526H668M1056 527Q1165 528 1281 529 1305 530 1326 525M1395 528H1458" stroke-width="5"/>
+  </g>
+  <use href="#mobi-world" transform="translate(0 2.5)" fill="#00aeff" stroke="#00caff" stroke-width="1" opacity=".72" filter="url(#mobi-glow-world)"/>
+
+  <g>
+    <use href="#mobi-orbit-top" fill="url(#mobi-orbit)"/>
+    <g clip-path="url(#mobi-top-clip)" fill="none">
+      <path d="M1210 177C1250 162 1332 152 1374 178 1444 220 1481 286 1406 312" stroke="#0087f7" stroke-width="35" filter="url(#mobi-soft)"/>
+      <path d="M1434 147C1454 175 1471 195 1503 217" stroke="#89ffff" stroke-width="23" filter="url(#mobi-glint)"/>
+      <path d="M1063 176Q1149 160 1215 159C1304 158 1385 178 1412 214 1432 240 1420 270 1391 297" stroke="#05fffd" stroke-width="4.9"/>
+      <path d="M974 194C1085 154 1178 135 1270 131 1352 128 1424 136 1459 157 1493 177 1509 207 1501 234 1493 267 1462 302 1422 328" stroke="url(#mobi-top-glint)" stroke-width="6.5"/>
+    </g>
+
+    <use href="#mobi-orbit-bottom" fill="#06f3f8"/>
+    <g clip-path="url(#mobi-bottom-clip)" fill="none">
+      <path d="M488 484C448 500 414 520 421 541 432 568 488 569 530 568" stroke="#049bfa" stroke-width="21" filter="url(#mobi-soft)"/>
+      <path d="M485 479C429 499 355 529 354 555 353 565 361 573 373 579" stroke="url(#mobi-sweep-glint)" stroke-width="6.5"/>
+      <path d="M489 484C451 501 424 524 427 539 431 558 472 563 515 563 608 564 715 542 816 520" stroke="#46ffff" stroke-width="4"/>
+      <path d="M472 562C514 568 573 563 604 558" stroke="#dcffff" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <use href="#mobi-world" fill="url(#mobi-world-fill)" fill-rule="evenodd"/>
+
+  <g fill="url(#mobi-metal)" fill-rule="evenodd">
+    <use href="#mobi-m"/><use href="#mobi-b"/><use href="#mobi-i"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <g clip-path="url(#mobi-m-clip)">
+      <path d="M197 476C263 446 338 396 397 369S462 440 510 462 607 420 665 385 733 352 779 342" stroke="#fff" stroke-opacity=".83" stroke-width="28" filter="url(#mobi-soft)"/>
+      <path d="M249 468 379 418M468 455Q520 486 588 436M612 475Q655 440 746 433" stroke="#667d91" stroke-opacity=".38" stroke-width="23" filter="url(#mobi-soft)"/>
+    </g>
+    <g clip-path="url(#mobi-b-clip)">
+      <path d="M1073 455C1115 412 1162 396 1213 395S1327 408 1399 413" stroke="#fff" stroke-opacity=".86" stroke-width="26" filter="url(#mobi-soft)"/>
+      <path d="M1065 476Q1142 446 1194 459M1266 477Q1354 459 1385 431" stroke="#6c869a" stroke-opacity=".37" stroke-width="24" filter="url(#mobi-soft)"/>
+    </g>
+    <g clip-path="url(#mobi-i-clip)">
+      <path d="M1414 452 1506 404" stroke="#fff" stroke-opacity=".62" stroke-width="26" filter="url(#mobi-soft)"/>
+      <path d="M1400 488 1523 442" stroke="#637d92" stroke-opacity=".50" stroke-width="24" filter="url(#mobi-soft)"/>
+    </g>
+    <path d="M1167 423 1147 475H1277C1299 475 1318 466 1323 450 1328 433 1314 423 1298 423Z" stroke="#faffff" stroke-width="3.4"/>
+    <path d="M1054 526 1109 380M1395 528 1476 309M229 522 316 363 350 297" stroke="#fff" stroke-opacity=".75" stroke-width="2.3"/>
+    <g stroke="url(#mobi-edge)" stroke-linejoin="round" stroke-width="2.25">
+      <use href="#mobi-m"/><use href="#mobi-b"/><use href="#mobi-i"/>
+    </g>
+    <path d="M228 525H318Q327 525 331 519M596 526H666Q675 526 680 521M1054 526 1289 528Q1310 528 1325 524M1396 528H1456Q1465 528 1469 522" stroke="#d8ffff" stroke-width="2.2"/>
+  </g>
+
+  <use href="#mobi-ring" fill="url(#mobi-power)"/>
+  <g clip-path="url(#mobi-ring-clip)" fill="none" stroke-linecap="round">
+    <path d="M768 425C759 481 818 523 890 516 961 511 1051 464 1073 391" stroke="#0076fb" stroke-opacity=".74" stroke-width="21" filter="url(#mobi-soft)"/>
+    <path d="M750 438C762 374 822 322 899 303M1022 303Q1048 312 1063 334" stroke="#ccffff" stroke-width="13" opacity=".88" filter="url(#mobi-reflection)"/>
+    <path d="M757 469C775 520 841 544 913 529 992 513 1049 471 1073 413" stroke="#00fffd" stroke-opacity=".67" stroke-width="12" filter="url(#mobi-reflection)"/>
+  </g>
+  <use href="#mobi-ring" fill="none" stroke="url(#mobi-rim)" stroke-width="3.15" stroke-linejoin="round"/>
+  <path d="M897 327C850 338 810 372 800 411 789 458 827 489 886 488 949 488 1013 451 1032 402 1047 364 1026 336 991 327" fill="none" stroke="#e8ffff" stroke-width="1.8"/>
+  <use href="#mobi-switch" fill="url(#mobi-button)" stroke="#dcffff" stroke-width="2.2"/>
+</svg>
