@@ -1261,8 +1261,69 @@
     }
   }
 
+  function ligarVideo() {
+    const hero = doc.querySelector('[data-mm-hero]');
+    const caixa = hero ? hero.querySelector('[data-mm-video]') : null;
+    const video = caixa ? caixa.querySelector('video') : null;
+    const botao = hero ? hero.querySelector('[data-mm-video-pausa]') : null;
+    if (!video || typeof video.play !== 'function') return;
+    hero.classList.add('hero--com-video');
+    const conexao = janela.navigator && janela.navigator.connection;
+    if (movimentoReduzido() || (conexao && conexao.saveData)) return;
+    let largo = null;
+    try {
+      largo = janela.matchMedia('(min-width: 64em)');
+    } catch (_erro) {
+      largo = null;
+    }
+    let pausadoPeloUsuario = false;
+    let visivel = true;
+    const fonte = () => video.getAttribute(largo && largo.matches ? 'data-mm-video-desktop' : 'data-mm-video-celular');
+    const tocar = () => {
+      if (pausadoPeloUsuario || !visivel) return;
+      const promessa = video.play();
+      if (promessa && typeof promessa.then === 'function') {
+        promessa.then(() => {
+          caixa.classList.add('is-tocando');
+          if (botao) botao.hidden = false;
+        }).catch(() => {});
+      }
+    };
+    const carregar = () => {
+      const src = fonte();
+      if (!src || video.getAttribute('src') === src) return;
+      video.setAttribute('src', src);
+      video.load();
+      tocar();
+    };
+    carregar();
+    if (largo && typeof largo.addEventListener === 'function') largo.addEventListener('change', carregar);
+    if (botao) {
+      const rotulo = botao.querySelector('[data-mm-video-pausa-rotulo]');
+      botao.addEventListener('click', () => {
+        pausadoPeloUsuario = !pausadoPeloUsuario;
+        botao.setAttribute('aria-pressed', String(pausadoPeloUsuario));
+        if (rotulo) rotulo.textContent = pausadoPeloUsuario ? 'Tocar o vídeo' : 'Pausar o vídeo';
+        if (pausadoPeloUsuario) video.pause();
+        else tocar();
+      });
+    }
+    if (typeof janela.IntersectionObserver === 'function') {
+      new janela.IntersectionObserver((entradas) => {
+        visivel = entradas[0].isIntersecting;
+        if (visivel) tocar();
+        else video.pause();
+      }).observe(hero);
+    }
+    doc.addEventListener('visibilitychange', () => {
+      if (doc.hidden) video.pause();
+      else tocar();
+    });
+  }
+
   function iniciar() {
     ligarTopo();
+    ligarVideo();
     ligarMenu();
     ligarFlutuante();
     ligarMapa();
