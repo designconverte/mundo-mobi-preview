@@ -3834,3 +3834,127 @@ html.mm-menu-aberto .flutuante {
     border-radius: 12px;
   }
 }
+
+.mm-ficha dt {
+  font-size: 0.9375rem;
+}
+
+.mm-ficha dd {
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.mm-ficha .es-catalogo-especificacoes__item {
+  gap: 1.25rem;
+  padding: 0.8125rem 0;
+}
+
+.mm-modal .es-catalogo-lista-tecnica li {
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+}
+
+.mm-modal__aviso-ficha {
+  font-size: 0.8125rem;
+}
+
+@media (max-width: 63.99em) {
+  .mm-modal__galeria {
+    height: 38vh;
+    max-height: 21rem;
+    min-height: 15rem;
+  }
+
+  .mm-modal .es-catalogo-galeria__foto {
+    padding: 2.75rem 1rem 0.25rem;
+  }
+
+  .mm-modal__galeria::before {
+    left: 14%;
+    right: 14%;
+    bottom: 24%;
+    height: 14%;
+  }
+
+  .mm-modal__miniaturas {
+    padding: 0.375rem 0.75rem 0.5rem;
+  }
+
+  .mm-modal__mini {
+    width: 3rem;
+  }
+
+  .mm-modal__painel {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .mm-modal__topo {
+    flex: none;
+    gap: 0.375rem;
+    padding: 0.875rem 1.125rem 0.75rem;
+    border-bottom: 1px solid var(--mm-gelo-200);
+    background: var(--mm-branco);
+  }
+
+  .mm-modal__eyebrow {
+    font-size: 0.625rem;
+  }
+
+  .mm-modal .es-catalogo-modal__titulo {
+    padding-right: 0;
+    font-size: 1.75rem;
+  }
+
+  .mm-numeros--modal {
+    margin-top: 0.25rem;
+  }
+
+  .mm-numeros--modal .es-catalogo-especificacoes__item {
+    padding: 0.5rem 0.25rem;
+  }
+
+  .mm-numeros--modal dd b {
+    font-size: 1.375rem;
+  }
+
+  .mm-numeros--modal dt {
+    font-size: 0.75rem;
+  }
+
+  .mm-modal__corpo {
+    flex: 1 1 auto;
+    min-height: 0;
+    padding: 0.75rem 1.125rem 1.25rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .mm-modal__base {
+    position: static;
+    flex: none;
+    gap: 0.625rem;
+    padding: 0.75rem 1.125rem calc(0.875rem + env(safe-area-inset-bottom));
+    box-shadow: 0 -12px 24px -18px rgb(7 16 31 / 0.35);
+  }
+
+  .mm-modal .es-catalogo-modal__barra {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .mm-modal .es-catalogo-preco__valor {
+    font-size: 1.5rem;
+  }
+
+  .mm-modal .es-catalogo-modal__barra .es-catalogo-modal__comprar {
+    min-height: 3.25rem;
+  }
+
+  .mm-modal__nota {
+    display: none;
+  }
+}
